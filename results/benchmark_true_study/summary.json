@@ -1,0 +1,6 @@
+{
+  "best_signature": "d6_w32_e1_s16_sepconv3x3-avgpool-conv3x3_a1_r128",
+  "best_objective": 0.996068,
+  "best_source": "fallback_preview",
+  "best_fidelity": "preview"
+}

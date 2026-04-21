@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+<rect width="1400" height="800" fill="#f8fafc"/>
+<rect x="40" y="40" width="1320" height="720" rx="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<text x="70" y="95" font-size="40" font-family="Arial" font-weight="700" fill="#0f172a">OmniNAS Lab System Architecture</text>
+<rect x="90" y="170" width="240" height="120" rx="18" fill="#e2e8f0" stroke="#475569"/>
+<text x="120" y="225" font-size="28" font-family="Arial" fill="#0f172a">Search Space</text>
+<text x="120" y="260" font-size="20" font-family="Arial" fill="#334155">topology · width · depth</text>
+<rect x="390" y="170" width="240" height="120" rx="18" fill="#dbeafe" stroke="#475569"/>
+<text x="430" y="225" font-size="28" font-family="Arial" fill="#0f172a">Optimizer</text>
+<text x="430" y="260" font-size="20" font-family="Arial" fill="#334155">random · evo · MO search</text>
+<rect x="690" y="170" width="280" height="120" rx="18" fill="#dcfce7" stroke="#475569"/>
+<text x="735" y="225" font-size="28" font-family="Arial" fill="#0f172a">Benchmark Layer</text>
+<text x="735" y="260" font-size="20" font-family="Arial" fill="#334155">surrogate · NAS-Bench · NATS</text>
+<rect x="1030" y="170" width="250" height="120" rx="18" fill="#fae8ff" stroke="#475569"/>
+<text x="1065" y="225" font-size="28" font-family="Arial" fill="#0f172a">Artifacts</text>
+<text x="1065" y="260" font-size="20" font-family="Arial" fill="#334155">CSV · JSON · PNG · HTML</text>
+<rect x="180" y="430" width="320" height="150" rx="18" fill="#fee2e2" stroke="#475569"/>
+<text x="220" y="490" font-size="28" font-family="Arial" fill="#0f172a">Hardware-aware scorer</text>
+<text x="220" y="525" font-size="20" font-family="Arial" fill="#334155">latency · energy · params</text>
+<rect x="560" y="430" width="320" height="150" rx="18" fill="#fef3c7" stroke="#475569"/>
+<text x="615" y="490" font-size="28" font-family="Arial" fill="#0f172a">Robustness proxy</text>
+<text x="615" y="525" font-size="20" font-family="Arial" fill="#334155">clean vs robust trade-offs</text>
+<rect x="940" y="430" width="260" height="150" rx="18" fill="#e0f2fe" stroke="#475569"/>
+<text x="980" y="490" font-size="28" font-family="Arial" fill="#0f172a">Publication layer</text>
+<text x="980" y="525" font-size="20" font-family="Arial" fill="#334155">boards · reports · README</text>
+<line x1="330" y1="230" x2="390" y2="230" stroke="#334155" stroke-width="4"/>
+<line x1="630" y1="230" x2="690" y2="230" stroke="#334155" stroke-width="4"/>
+<line x1="970" y1="230" x2="1030" y2="230" stroke="#334155" stroke-width="4"/>
+<line x1="830" y1="290" x2="830" y2="430" stroke="#334155" stroke-width="4"/>
+<line x1="830" y1="290" x2="340" y2="430" stroke="#334155" stroke-width="4"/>
+<line x1="830" y1="290" x2="1090" y2="430" stroke="#334155" stroke-width="4"/>
+</svg>

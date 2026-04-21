@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage[margin=1in]{geometry}
+\title{CA-NAS Omega: Cognitive-Aware Neural Architecture Search for Behaviorally Efficient Multi-Objective NAS}
+\author{Faizan Ahmed Khan}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+This repository paper draft presents CA-NAS Omega, a cognitive-aware neural architecture search framework that augments a conventional multi-objective NAS objective with a cognitive complexity penalty derived from activation entropy, gradient variance, path redundancy, and layer mutual information. The system is implemented as an extensible NAS lab platform with benchmark adapters, proxy predictors, one-shot supernet scaffolding, and a paper-facing reporting stack. In the bundled preview protocol, CA-NAS Omega yields a positive mean improvement over the baseline objective while producing a more interpretable frontier between accuracy, efficiency, and architectural complexity.
+\end{abstract}
+\section{Method}
+We optimize
+\[
+\mathcal{J}(a)=\alpha\,Acc(a)+\beta\,Rob(a)-\gamma\,Lat(a)-\delta\,Eng(a)-\eta\,Cog(a),
+\]
+where $Cog(a)$ is the cognitive complexity term.
+\section{Cognitive complexity}
+The cognitive term is composed as
+\[
+Cog(a)=w_1 H_{act}(a)+w_2 Var_{grad}(a)+w_3 R_{path}(a)+w_4 I_{layer}(a).
+\]
+\section{Protocol}
+The repository ships with a preview protocol using proxy and surrogate signals so that the full analysis pipeline remains executable without heavyweight external datasets. The same pipeline can be re-targeted to benchmark-backed backends for formal claims.
+\section{Results summary}
+The packaged study provides a leaderboard, ablation table, bootstrap interval on improvement, behavior clustering, and evidence boards suitable for GitHub and manuscript preparation.
+\section{Conclusion}
+CA-NAS Omega reframes the project from a NAS tool into a NAS research direction by introducing a structural-complexity-aware search objective and a richer evidence pipeline.
+\end{document}

@@ -1,0 +1,11 @@
+{
+  "candidate_count": 64,
+  "history_rows": 107,
+  "best_arch": "supernet_path_019",
+  "best_composite_score": 116.459,
+  "best_pred_val_accuracy": 91.959,
+  "best_pred_robust_accuracy": 88.167,
+  "best_pred_latency_ms": 14.16,
+  "best_pred_energy_mj": 20.272,
+  "mode": "preview_surrogate_but_protocol_heavy"
+}

@@ -1,0 +1,11 @@
+# Real benchmark assets
+OMNINAS_NB201_PATH=/absolute/path/to/NAS-Bench-201-v1_1-096897.pth
+OMNINAS_NATS_PATH=/absolute/path/to/NATS-sss-v1_0-50262-simple
+OMNINAS_HWNAS_PATH=/absolute/path/to/HW-NAS-Bench-v1_0.pickle
+
+# Optional study storage
+OMNINAS_STUDY_DB=sqlite:///omninas_canas.db
+
+# Execution mode
+OMNINAS_BACKEND_MODE=real
+OMNINAS_ENABLE_PREVIEW_FALLBACK=0

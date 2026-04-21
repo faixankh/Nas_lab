@@ -1,0 +1,9 @@
+component,weight,direction,role
+validation_accuracy,0.38,maximize,paper-grade objective
+robust_accuracy_proxy,0.17,maximize,stability under perturbation
+latency_penalty,0.12,minimize,deployment cost
+energy_penalty,0.08,minimize,hardware-aware pressure
+activation_entropy,0.08,minimize,cognitive complexity
+gradient_variance,0.06,minimize,optimization smoothness
+path_redundancy,0.06,minimize,topological waste
+mutual_information_proxy,0.05,minimize,representation overlap

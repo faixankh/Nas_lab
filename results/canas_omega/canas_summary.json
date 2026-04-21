@@ -1,0 +1,24 @@
+{
+  "study_name": "ca_nas_omega",
+  "candidate_count": 84,
+  "best_arch": "supernet_path_019",
+  "best_signature": "supernet_path_019",
+  "best_canas_objective": 128.493434,
+  "best_baseline_objective": 122.601012,
+  "behavior_clusters": {
+    "efficient_frontier": 76,
+    "unstable_dense": 8
+  },
+  "improvement_bootstrap": {
+    "mean": 5.795315,
+    "ci_low": 5.778309,
+    "ci_high": 5.815438
+  },
+  "wilcoxon_proxy": {
+    "signed_rank_stat": 0,
+    "z_proxy": 4.782139,
+    "p_proxy": 0.008378
+  },
+  "cliffs_delta": 1.0,
+  "claim_boundary": "preview_surrogate_protocol_with_novel_cognitive_objective"
+}

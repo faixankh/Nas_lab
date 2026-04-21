@@ -1,0 +1,18 @@
+{
+  "full_objective": {
+    "mean_objective": 0.750775,
+    "max_objective": 0.95473
+  },
+  "no_robustness_term": {
+    "mean_objective": 0.457221,
+    "max_objective": 0.66486
+  },
+  "weak_hardware_penalty": {
+    "mean_objective": 1.032673,
+    "max_objective": 1.107706
+  },
+  "aggressive_hardware_penalty": {
+    "mean_objective": 0.34927,
+    "max_objective": 0.699622
+  }
+}

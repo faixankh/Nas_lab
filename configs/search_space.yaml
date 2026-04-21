@@ -1,0 +1,14 @@
+
+search_space:
+  depth: [6, 8, 10, 12]
+  width: [24, 32, 40, 48, 64]
+  expansion: [1, 2, 4, 6]
+  stem: [16, 24, 32]
+  ops: [skip, conv3x3, conv5x5, sepconv3x3, avgpool]
+  attention: [0, 1]
+  resolution: [128, 160, 192, 224]
+objectives:
+  - maximize: val_accuracy
+  - maximize: robust_accuracy
+  - minimize: latency_ms
+  - minimize: energy_j

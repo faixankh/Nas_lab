@@ -1,0 +1,19 @@
+{
+  "benchmarks": {
+    "nasbench201": {
+      "env_var": "OMNINAS_NB201_PATH",
+      "expected_file": "NAS-Bench-201-v1_1-096897.pth",
+      "status": false
+    },
+    "natsbench": {
+      "env_var": "OMNINAS_NATS_PATH",
+      "expected_file": "NATS-tss-v1_0-3ffb9-simple",
+      "status": false
+    },
+    "hw_nas_bench": {
+      "env_var": "OMNINAS_HWNAS_PATH",
+      "expected_file": "HW-NAS-Bench-v1_0.pickle",
+      "status": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "study_name": "paper_grade_preview",
+  "benchmark_adapters": [
+    "surrogate",
+    "nasbench201",
+    "natsbench",
+    "hw_nas_bench"
+  ],
+  "datasets": [
+    "cifar10",
+    "cifar100",
+    "imagenet16-120"
+  ],
+  "notes": [
+    "Packaged results are preview artifacts generated from calibrated adapter fallbacks.",
+    "Use real benchmark query backends for publication claims.",
+    "Persistent Optuna studies supported via sqlite storage."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "surrogate": {
+    "best_signature": "d10_w24_e1_s16_conv3x3-sepconv3x3-conv5x5_a1_r128",
+    "best_val_accuracy": 0.915,
+    "best_latency_ms": 13.409,
+    "best_params_m": 1.85
+  },
+  "nasbench201": {
+    "best_signature": "d10_w24_e1_s16_conv3x3-sepconv3x3-conv5x5_a1_r128",
+    "best_val_accuracy": 0.923,
+    "best_latency_ms": 13.409,
+    "best_params_m": 1.85
+  },
+  "natsbench": {
+    "best_signature": "d10_w24_e1_s16_conv3x3-sepconv3x3-conv5x5_a1_r128",
+    "best_val_accuracy": 0.913,
+    "best_latency_ms": 13.409,
+    "best_params_m": 1.85
+  },
+  "hw_nas_bench": {
+    "best_signature": "d6_w24_e1_s32_skip-avgpool-sepconv3x3_a0_r128",
+    "best_val_accuracy": 0.8254,
+    "best_latency_ms": 15.377,
+    "best_params_m": 1.141
+  }
+}

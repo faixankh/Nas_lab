@@ -1,0 +1,6 @@
+setting,score_mean
+baseline_multi_objective,120.329745
+ca_nas_full,126.12506
+no_entropy,126.34682
+no_redundancy,126.156351
+single_objective_acc_only,90.240533

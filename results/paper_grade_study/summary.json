@@ -1,0 +1,7 @@
+{
+  "best_signature": "d8_w24_e1_s16_conv3x3-sepconv3x3-conv5x5_a0_r128",
+  "best_objective": 1.005458,
+  "best_val_accuracy": 0.923,
+  "best_latency_ms": 11.227,
+  "best_params_m": 1.326
+}

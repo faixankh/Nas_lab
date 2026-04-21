@@ -1,0 +1,11 @@
+{
+  "study_name": "omninas_multiobjective_preview",
+  "num_trials": 160,
+  "best_signature": "d6_w32_e1_s16_sepconv3x3-avgpool-conv3x3_a1_r128",
+  "best_objective": 0.8775,
+  "best_val_accuracy": 0.915,
+  "best_latency_ms": 11.227,
+  "best_params_m": 1.576,
+  "pareto_candidates": 14,
+  "notes": "Preview artifact generated from included surrogate benchmark; replace with real benchmark adapters for publication-grade results."
+}

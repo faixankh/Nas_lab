@@ -1,0 +1,21 @@
+{
+  "allowed_claims": [
+    "workflow completeness",
+    "objective formulation",
+    "search orchestration design",
+    "reproducibility scaffolding",
+    "preview-mode artifact generation"
+  ],
+  "forbidden_claims_without_backends": [
+    "benchmark-backed SOTA",
+    "official benchmark superiority",
+    "hardware-verified latency/energy leadership",
+    "publication-ready quantitative claims"
+  ],
+  "required_for_real_claims": [
+    "official benchmark assets connected",
+    "backend_ready=true in manifest",
+    "seeded repeated studies completed",
+    "all front-page boards regenerated from real runs"
+  ]
+}

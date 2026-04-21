@@ -1,0 +1,41 @@
+{
+  "runs": [
+    {
+      "benchmark": "nasbench201",
+      "dataset": "cifar10",
+      "backend_ready_ratio": 0.0,
+      "best_signature": "d6_w32_e1_s16_sepconv3x3-avgpool-conv3x3_a1_r128",
+      "best_objective": 0.996068,
+      "source": "fallback_preview",
+      "fidelity": "preview"
+    },
+    {
+      "benchmark": "natsbench",
+      "dataset": "cifar100",
+      "backend_ready_ratio": 0.0,
+      "best_signature": "d6_w32_e1_s16_sepconv3x3-avgpool-conv3x3_a1_r128",
+      "best_objective": 0.984668,
+      "source": "fallback_preview",
+      "fidelity": "preview"
+    },
+    {
+      "benchmark": "hw_nas_bench",
+      "dataset": "cifar10",
+      "backend_ready_ratio": 0.0,
+      "best_signature": "d6_w24_e1_s32_conv3x3-conv5x5-avgpool_a1_r128",
+      "best_objective": 0.889418,
+      "source": "fallback_preview",
+      "fidelity": "preview"
+    }
+  ],
+  "claim_boundary": [
+    "nasbench201/cifar10: preview-only fallback",
+    "natsbench/cifar100: preview-only fallback",
+    "hw_nas_bench/cifar10: preview-only fallback"
+  ],
+  "environment": {
+    "OMNINAS_NB201_PATH": false,
+    "OMNINAS_NATS_PATH": false,
+    "OMNINAS_HWNAS_PATH": false
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "setting": "baseline_multi_objective",
+    "score_mean": 120.329745
+  },
+  {
+    "setting": "ca_nas_full",
+    "score_mean": 126.12506
+  },
+  {
+    "setting": "no_entropy",
+    "score_mean": 126.34682
+  },
+  {
+    "setting": "no_redundancy",
+    "score_mean": 126.156351
+  },
+  {
+    "setting": "single_objective_acc_only",
+    "score_mean": 90.240533
+  }
+]

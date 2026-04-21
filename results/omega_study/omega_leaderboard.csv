@@ -1,0 +1,13 @@
+arch_id,depth,width,ops,params_m,latency_ms,path_source,rung,budget_epochs,zero_cost_score,pred_val_accuracy,pred_robust_accuracy,pred_latency_ms,pred_energy_mj,pred_ece,composite_score
+supernet_path_019,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,0,1,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_039,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,0,1,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_059,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,0,1,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_019,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,1,4,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_039,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,1,4,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_059,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,1,4,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_019,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,2,12,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_039,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,2,12,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_059,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,2,12,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_019,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,3,50,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_039,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,3,50,14.696,91.959,88.167,14.16,20.272,4.561,116.459
+supernet_path_059,14,64,"['mbconv3x3', 'conv3x3', 'avg_pool3x3', 'none']",2.528,14.16,one_shot_supernet,3,50,14.696,91.959,88.167,14.16,20.272,4.561,116.459

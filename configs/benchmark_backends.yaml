@@ -1,0 +1,12 @@
+nasbench201:
+  env_var: OMNINAS_NB201_PATH
+  expected_suffix: .pth
+  api_import: nas_201_api
+natsbench:
+  env_var: OMNINAS_NATS_PATH
+  expected_suffix: simple
+  api_import: nats_bench
+hw_nas_bench:
+  env_var: OMNINAS_HWNAS_PATH
+  expected_suffix: .pickle
+  api_import: hw_nas_bench_api

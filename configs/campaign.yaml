@@ -1,0 +1,27 @@
+campaign_name: ca_nas_omega_benchmark_backed
+search_trials: 256
+seeds: [7, 11, 19, 29, 47]
+budgets: [16, 32, 64, 128, 200]
+objectives:
+  - validation_accuracy
+  - robust_accuracy_proxy
+  - latency_penalty
+  - energy_penalty
+  - cognitive_complexity
+backends:
+  - name: nasbench201
+    dataset: cifar10
+    mode: real
+  - name: natsbench
+    dataset: cifar100
+    mode: real
+  - name: hwnasbench
+    dataset: cifar10
+    mode: real
+statistics:
+  - bootstrap_ci
+  - wilcoxon_signed_rank_proxy
+  - cliffs_delta
+reports:
+  html: reports/ca_nas_benchmark_backed_report.html
+  figures_dir: assets/figures/canas_omega

@@ -1,0 +1,16 @@
+backend,dataset,seed,budget,status,artifact_target
+nasbench201,cifar10,7,128,pending_real_backend,results/real_runs/nasbench201_cifar10_seed7.json
+nasbench201,cifar10,11,128,pending_real_backend,results/real_runs/nasbench201_cifar10_seed11.json
+nasbench201,cifar10,19,128,pending_real_backend,results/real_runs/nasbench201_cifar10_seed19.json
+nasbench201,cifar10,29,128,pending_real_backend,results/real_runs/nasbench201_cifar10_seed29.json
+nasbench201,cifar10,47,128,pending_real_backend,results/real_runs/nasbench201_cifar10_seed47.json
+natsbench,cifar100,7,128,pending_real_backend,results/real_runs/natsbench_cifar100_seed7.json
+natsbench,cifar100,11,128,pending_real_backend,results/real_runs/natsbench_cifar100_seed11.json
+natsbench,cifar100,19,128,pending_real_backend,results/real_runs/natsbench_cifar100_seed19.json
+natsbench,cifar100,29,128,pending_real_backend,results/real_runs/natsbench_cifar100_seed29.json
+natsbench,cifar100,47,128,pending_real_backend,results/real_runs/natsbench_cifar100_seed47.json
+hwnasbench,cifar10,7,64,pending_real_backend,results/real_runs/hwnasbench_cifar10_seed7.json
+hwnasbench,cifar10,11,64,pending_real_backend,results/real_runs/hwnasbench_cifar10_seed11.json
+hwnasbench,cifar10,19,64,pending_real_backend,results/real_runs/hwnasbench_cifar10_seed19.json
+hwnasbench,cifar10,29,64,pending_real_backend,results/real_runs/hwnasbench_cifar10_seed29.json
+hwnasbench,cifar10,47,64,pending_real_backend,results/real_runs/hwnasbench_cifar10_seed47.json

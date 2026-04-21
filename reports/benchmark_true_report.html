@@ -1,0 +1,24 @@
+
+    <html><head><title>OmniNAS Lab Paper-Grade Report</title>
+    <style>
+    body{font-family:Arial,sans-serif;margin:24px;background:#f7f8fb;color:#1d2330}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .card{background:white;padding:16px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+    img{max-width:100%;border-radius:10px}
+    code{background:#eef1f6;padding:2px 6px;border-radius:6px}
+    </style></head><body>
+    <h1>OmniNAS Lab — paper-grade report</h1>
+    <p>This report summarizes the packaged preview experiments, ablations, and adapter-level comparisons.</p>
+    <div class="grid">
+      <div class="card"><h3>Pareto frontier</h3><img src="../assets/figures/paper_pareto_frontier.png"></div>
+      <div class="card"><h3>Ablation study</h3><img src="../assets/figures/ablation_board.png"></div>
+      <div class="card"><h3>Benchmark comparison</h3><img src="../assets/figures/benchmark_comparison_board.png"></div>
+      <div class="card"><h3>Seed stability</h3><img src="../assets/figures/seed_stability_board.png"></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>Reproducibility</h3>
+      <p>Persistent study support is implemented through <code>optuna.create_study(..., storage=&lt;sqlite-url&gt;)</code>.</p>
+      <p>Packaged preview outputs are located under <code>results/paper_grade_study/</code>.</p>
+    </div>
+    </body></html>
+    

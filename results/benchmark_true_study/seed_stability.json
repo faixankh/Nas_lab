@@ -1,0 +1,26 @@
+{
+  "3": {
+    "best_objective": 0.909006,
+    "best_signature": "d6_w24_e2_s24_avgpool-conv3x3-conv5x5_a1_r128"
+  },
+  "7": {
+    "best_objective": 0.988906,
+    "best_signature": "d6_w32_e1_s32_conv3x3-conv5x5-sepconv3x3_a0_r128"
+  },
+  "11": {
+    "best_objective": 1.004516,
+    "best_signature": "d8_w24_e1_s24_sepconv3x3-sepconv3x3-conv3x3_a0_r128"
+  },
+  "17": {
+    "best_objective": 0.693224,
+    "best_signature": "d10_w48_e1_s24_conv3x3-skip-sepconv3x3_a1_r160"
+  },
+  "23": {
+    "best_objective": 0.95473,
+    "best_signature": "d6_w24_e1_s24_skip-conv3x3-conv5x5_a0_r160"
+  },
+  "31": {
+    "best_objective": 0.859176,
+    "best_signature": "d6_w48_e1_s24_conv3x3-skip-conv3x3_a0_r160"
+  }
+}

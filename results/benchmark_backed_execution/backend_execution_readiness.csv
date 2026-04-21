@@ -1,0 +1,5 @@
+backend,dataset,required_asset,backend_ready,status,next_action
+nasbench201,cifar10,API file + official query backend,False,preview_only,set OMNINAS_NB201_PATH and install nas-bench-201
+natsbench,cifar100,API file + official query backend,False,preview_only,set OMNINAS_NATS_PATH and install nats_bench
+hwnasbench,cifar10,hardware table + official query backend,False,preview_only,set OMNINAS_HWNAS_PATH and install hw_nas_bench
+surrogate_preview,mixed,bundled calibrated preview,True,ready,"used only for workflow/debug, not final claims"

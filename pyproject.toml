@@ -1,0 +1,14 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omninas-lab"
+version = "0.1.0"
+description = "Research-grade neural architecture search lab platform"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

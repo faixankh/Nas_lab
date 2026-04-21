@@ -1,0 +1,11 @@
+{
+  "preview_safe_objective": {
+    "mean_objective": 0.687047
+  },
+  "hardware_biased_objective": {
+    "mean_objective": 0.137113
+  },
+  "robustness_biased_objective": {
+    "mean_objective": 0.771307
+  }
+}
